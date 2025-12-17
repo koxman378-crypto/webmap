@@ -1,0 +1,57 @@
+import Image from "next/image";
+
+const DWDM = () => {
+  return (
+    <>
+      <div className="relative w-full h-[30rem]">
+        <Image
+          src="/bg.jpg"
+          alt=""
+          layout="fill"
+          objectFit="cover"
+          className="rounded-md"
+        />
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white text-center">
+          <h1 className="text-4xl font-bold mb-4">
+            DWDM operation and maintenance
+          </h1>
+          <p className="text-lg pt-12">
+            Services <span>&gt;</span> DWDM operation and maintenance
+          </p>
+        </div>
+      </div>
+
+      <div className="max-w-6xl mx-auto py-20 text-gray-600 flex flex-col items-start">
+        
+        <Image
+          src="/dwdm.png"
+          alt=""
+          width={1000}
+          height={200}
+          style={{
+            position: "relative",
+            width: "550px",
+            maxWidth: "100%",
+            aspectRatio: "70/45",
+            margin: "2rem auto",
+            borderRadius: "8px", // added to replace the "rounded-md" className
+          }}
+        />
+        <h2 className="text-2xl font-bold mb-4 pt-12">
+          DWDM operation and maintenance
+        </h2>
+        <p className="text-base">
+          We offer expert Dense Wavelength Division Multiplexing (DWDM)
+          operation and maintenance services. Our team ensures your DWDM systems
+          operate at peak performance, providing high-bandwidth data
+          transmission over long distances. Regular maintenance checks and
+          prompt troubleshooting are part of our service to maintain network
+          integrity.
+          <br />
+        </p>
+      </div>
+    </>
+  );
+};
+
+export default DWDM;

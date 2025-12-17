@@ -1,0 +1,79 @@
+[
+  {
+    "index": 1,
+    "title": "Outside Plant (UG/OH Duct)",
+    "description": "Our Outside Plant services include comprehensive Underground (UG) and Overhead (OH) duct installations. We design and deploy robust duct systems to support high-capacity fiber optic networks.",
+    "longdesc": "This is a long description for Outside Plant (UG/OH Duct)",
+    "link": "/services/outside-plant-installation"
+  },
+  {
+    "index": 2,
+    "title": "Fiber Optic cable laying and Last mile",
+    "description": "We specialize in fiber optic cable laying, ensuring efficient and secure deployment from the central hub to the end user.",
+    "longdesc": "This is a long description for Fiber Optic cable laying and Last mile",
+    "link": "/services/fiber-optic"
+  },
+  {
+    "index": 3,
+    "title": "ODN implementation",
+    "description": "Our Optical Distribution Network (ODN) implementation service provides a complete solution for distributing fiber optic signals.",
+    "longdesc": "This is a long description for ODN implementation",
+    "link": "/services/odn-implementation"
+  },
+  {
+    "index": 4,
+    "title": "DWDM operation and maintenance",
+    "description": "We offer expert Dense Wavelength Division Multiplexing (DWDM) operation and maintenance services. Our team ensures your DWDM systems operate at peak performance, providing high-bandwidth data transmission over long distances.",
+    "longdesc": "This is a long description for DWDM operation and maintenance",
+    "link": "/services/dwdm"
+  },
+  {
+    "index": 5,
+    "title": "Fiber backbone route operation & maintenance",
+    "description": "Our Fiber Backbone Route operation and maintenance services ensure the core of your network remains robust and efficient. We monitor and maintain fiber routes to prevent disruptions and optimize performance. ",
+    "longdesc": "This is a long description for Fiber backbone route operation & maintenance",
+    "link": "/services/fiber-bakbone"
+  },
+  {
+    "index": 6,
+    "title": "FTTH Last mile installation and maintenance",
+    "description": "Our Fiber Backbone Route operation and maintenance services ensure the core of your network remains robust and efficient. We monitor and maintain fiber routes to prevent disruptions and optimize performance. ",
+    "longdesc": "This is a long description for FTTH Last mile installation and maintenance",
+    "link": "/services/ftth-lastmile"
+  },
+  {
+    "index": 7,
+    "title": "One-stop sales & service on Test Equipment, Splicer machines, and OH accessories",
+    "description": "Our one-stop sales and service center offers a wide range of test equipment, splicer machines, and overhead (OH) accessories. ",
+    "longdesc": "This is a long description for One-stop sales & service on Test Equipment, Splicer machines, and OH accessories",
+    "link": "/services/one-stop"
+  },
+  {
+    "index": 8,
+    "title": "Data Center building & equipment installation",
+    "description": "We offer turnkey solutions for data center construction and equipment installation. ",
+    "longdesc": "This is a long description for Data Center building & equipment installation",
+    "link": "/services/data-center"
+  },
+  {
+    "index": 9,
+    "title": "OLT configuration and Core management services",
+    "description": "Our Optical Line Terminal (OLT) configuration and core management services ensure your networks core is optimized for performance and scalability. We handle the setup, configuration, and management of OLTs to support large-scale fiber optic networks.",
+    "longdesc": "This is a long description for OLT configuration and Core management services",
+    "link": "/services/olt"
+  },
+  {
+    "index": 10,
+    "title": "ONU collecting and repairing services",
+    "description": "We provide comprehensive services for collecting and repairing Optical Network Units (ONUs).",
+    "longdesc": "This is a long description for ONU collecting and repairing services",
+    "link": "/services/onu"
+  },
+  {
+    "index": 10,
+    "title": "EDP services",
+    "description": "We also provide the outside plant work EDP (Easy Documentation Pro) is designed to provide the solution of Field Works/Field Activities controlling + Additionally to auto generate outside works result as PDF template for any industry for any project.",
+    "longdesc": "This is a long description for ONU collecting and repairing services",
+    "link": "/services/edp"
+  }
+]

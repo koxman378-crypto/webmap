@@ -1,0 +1,112 @@
+/* src/app/project-achivement/timeline.module.css */
+.timeline {
+  background: #ffffff;
+  padding: 10px 0; /* reduced from 20px */
+}
+
+.timeline ul {
+  padding: 10px 0; /* reduced from 20px */
+}
+
+.timeline ul li {
+  list-style-type: none;
+  position: relative;
+  width: 2px; /* reduced from 4px */
+  margin: 0 auto;
+  padding-top: 10px; /* reduced from 20px */
+  background: #807d7d;
+}
+
+.timeline ul li::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 15px; /* reduced from 20px */
+  height: 15px; /* reduced from 20px */
+  border-radius: 50%;
+  background: inherit;
+  z-index: 1;
+}
+
+.timeline ul li div {
+  position: relative;
+  bottom: 0;
+  width: 150px; /* reduced from 250px */
+  padding: 5px; /* reduced from 10px */
+  background: hsl(355, 100%, 66%);
+}
+
+.timeline ul li div::before {
+  content: "";
+  position: absolute;
+  bottom: 3px; /* reduced from 5px */
+  width: 0;
+  height: 0;
+  border-style: solid;
+}
+
+.timeline ul li:nth-child(odd) div {
+  left: 20px; /* reduced from 30px */
+}
+
+.timeline ul li:nth-child(odd) div::before {
+  left: -8px; /* reduced from -10px */
+  border-width: 4px 8px 4px 0;
+  border-color: transparent #ff0e22 transparent transparent;
+}
+
+.timeline ul li:nth-child(even) div {
+  left: -179px; /* reduced from -239px */
+}
+
+.timeline ul li:nth-child(even) div::before {
+  right: -8px; /* reduced from -10px */
+  border-width: 4px 0 4px 8px;
+  border-color: transparent transparent transparent #f45b69;
+}
+
+.time {
+  display: block;
+  font-size: 0.8rem; /* reduced from 1rem */
+  font-weight: bold;
+  margin-bottom: 3px; /* reduced from 5px */
+}
+
+.inView li::after {
+  background: #ff5c6a;
+}
+
+.inView div {
+  transform: none;
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Media Queries */
+@media screen and (max-width: 900px) {
+  .timeline ul li div {
+    width: 120px; /* reduced from 200px */
+  }
+  .timeline ul li:nth-child(even) div {
+    left: -149px; /* reduced from -209px */
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .timeline ul li {
+    margin-left: 10px; /* reduced from 15px */
+  }
+  .timeline ul li div {
+    width: calc(100vw - 51px); /* reduced from 71px */
+  }
+  .timeline ul li:nth-child(even) div {
+    left: 20px; /* reduced from 30px */
+  }
+  .timeline ul li:nth-child(even) div::before {
+    left: -8px; /* reduced from -10px */
+    border-width: 4px 8px 4px 0;
+    border-color: transparent #f45b69 transparent transparent;
+  }
+}
